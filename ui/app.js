@@ -1,6 +1,12 @@
 const { invoke, Channel } = window.__TAURI__.core;
 const $ = (id) => document.getElementById(id);
 
+// brand theme switches on a .dark class, so follow the OS setting
+const darkQuery = matchMedia('(prefers-color-scheme: dark)');
+const applyTheme = () => document.documentElement.classList.toggle('dark', darkQuery.matches);
+darkQuery.addEventListener('change', applyTheme);
+applyTheme();
+
 const HISTORY_KEY = 'history';
 const HISTORY_MAX = 30;
 const samples = { download: [], upload: [] };
