@@ -12,9 +12,9 @@
       {
         "title": "Wi-Fi Speed Tester",
         "width": 440,
-        "height": 720,
+        "height": 640,
         "minWidth": 380,
-        "minHeight": 600
+        "minHeight": 520
       }
     ],
     "security": {
