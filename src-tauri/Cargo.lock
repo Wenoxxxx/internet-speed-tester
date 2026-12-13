@@ -1519,6 +1519,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "internet-speed-tester"
+version = "2.0.0"
+dependencies = [
+ "bytes",
+ "futures-util",
+ "reqwest 0.12.28",
+ "serde",
+ "tauri",
+ "tauri-build",
+ "tokio",
+]
+
+[[package]]
 name = "ipnet"
 version = "2.12.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4117,19 +4130,6 @@ dependencies = [
  "thiserror 2.0.21",
  "windows",
  "windows-core",
-]
-
-[[package]]
-name = "wifi-speed-tester"
-version = "2.0.0"
-dependencies = [
- "bytes",
- "futures-util",
- "reqwest 0.12.28",
- "serde",
- "tauri",
- "tauri-build",
- "tokio",
 ]
 
 [[package]]
