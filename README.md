@@ -1,4 +1,4 @@
-# Wi-Fi Speed Tester
+# Internet Speed Tester
 
 A desktop internet speed tester for Windows. Version 2 is rewritten in Rust with [Tauri 2](https://tauri.app/): one small native app, no Python, Node.js or local server needed at runtime.
 
