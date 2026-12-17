@@ -39,6 +39,9 @@ ui/ (HTML/CSS/JS, bundled)            src-tauri/ (Rust)
 | `ui/` | Interface (no build step) |
 | `ui/brand/` | Files copied from OJ-branding-preset: `theme.css`, fonts, logo |
 | `.github/workflows/build.yml` | Builds the Windows exe and installer when a `v*` tag is pushed |
+| `.github/workflows/pr-check.yml` | Checks PR title and description on every PR |
+| `.github/ISSUE_TEMPLATE/issue.md` | Issue template for bug reports and feature requests |
+| `CONTRIBUTING.md` | Setup, test commands and PR rules |
 
 ## Development
 
@@ -63,6 +66,10 @@ cargo tauri build                    # installers in src-tauri/target/release/bu
 ### Releasing
 
 Bump `version` in `src-tauri/Cargo.toml` and `src-tauri/tauri.conf.json`, then push a tag (`git tag v2.1.0 && git push origin v2.1.0`). GitHub Actions builds the exe and installer and uploads them as a workflow artifact, ready to attach to a release.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Open an issue using the issue template for bugs or feature requests, and open PRs with the PR template filled in.
 
 ## Roadmap
 
