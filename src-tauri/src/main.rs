@@ -18,5 +18,5 @@ fn main() {
     tauri::Builder::default()
         .invoke_handler(tauri::generate_handler![run_speedtest])
         .run(tauri::generate_context!())
-        .expect("failed to start Wi-Fi Speed Tester");
+        .expect("failed to start Internet Speed Tester");
 }

@@ -1,5 +1,5 @@
 [package]
-name = "wifi-speed-tester"
+name = "internet-speed-tester"
 version = "2.0.0"
 edition = "2021"
 
